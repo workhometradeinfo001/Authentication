@@ -80,7 +80,6 @@ public class SpringSecurity {
             OAuth2AuthorizationRequest request = customizer.build();
             Map<String, Object> additionalParameters = new HashMap<>(request.getAdditionalParameters());
             additionalParameters.remove("nonce");
-
             customizer.additionalParameters(additionalParameters);
             customizer.attributes(attributes -> attributes.remove("nonce"));
         });

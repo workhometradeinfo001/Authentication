@@ -16,6 +16,7 @@ import org.togo.authentication.services.TokenVerificationService;
 @RequiredArgsConstructor
 public class TokenVerificationController {
 
+    //Service
     private final TokenVerificationService service;
 
     @PostMapping("/verification")
